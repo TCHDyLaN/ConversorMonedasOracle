@@ -10,7 +10,7 @@ import java.net.http.HttpResponse;
 public class VerificacionMoneda {
 
     public Monedas buscarMoneda(String monedaOrigen, String monedaDestino) {
-        URI direccion = URI.create("https://v6.exchangerate-api.com/v6/45e116971c9764c7d87714d3/pair/"+monedaOrigen+"/"+monedaDestino);
+        URI direccion = URI.create("https://v6.exchangerate-api.com/v6/TU_API/pair/"+monedaOrigen+"/"+monedaDestino);
 
         HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder().uri(direccion).build();
